@@ -28,16 +28,11 @@ This project demonstrates an end-to-end data pipeline built using Databricks and
 * Top-selling products
 * Country-wise contribution to total sales
 
-## 📸 Dashboard Preview
-
-(Add your dashboard screenshot here)
-
 ## 📁 Project Structure
 
 * `data/` → Dataset (CSV)
 * `notebook/` → Databricks notebook
 * `dashboard/` → Power BI dashboard file
-* `images/` → Dashboard screenshots
 
 ## 🚀 Key Highlights
 
